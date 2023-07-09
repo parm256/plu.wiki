@@ -1,0 +1,534 @@
+====Onset clusters====
+An additional constraint is that palatalised medial consonants *-nʲ- *-ŋʲ- *-lʲ- *-y- may only occur following peripheral consonants, while central consonants may only take unpalatalised medials. If a cluster of a central consonant and a following palatalised medial were to arise morphologically, it is believed a special rule would shift the palatalisation onto the initial consonant, e.g. *k-nʲ-, *ŋ-y- become *kʲn-, *ŋʲ- respectively. Palatalised consonants could still occur before a medial *-w-, an important consideration in their reconstruction.
+
+This theory simply explains the lack of medial *-y- following the traditional PKn consonants *tʰ *t *s *z *kʰ *k *cʰ *c *ɲ *r *l, as well as the more curious lack of the clusters *tʰr̥- *tr- *sr̥- *zr- *kʰr̥- *kr- *cʰr̥- *cr-, while their equivalents with *-l- are abundant. NPKn proposes that *r was originally palatalised *lʲ, thus being forbidden from clustering with other central consonants. If these forbidden clusters arose morphologically, they would shift the palatalisation to the onset, yielding clusters which are commonly attested:
+*{*t-lʲ-, *tʲ-lʲ-} → *tʲl- (traditional *sl̥-)
+*{*d-lʲ-, *dʲ-lʲ-} → *dʲl- (traditional *zl-)
+*{*k-lʲ-, *kʲ-lʲ-} → *kʲl- (traditional *cʰl̥-)
+*{*g-lʲ-, *gʲ-lʲ-} → *gʲl- (traditional *cl-)
+The traditional constraints regarding medial nasals in onsets generally also hold, that homorganic clusters are forbidden and nasal-nasal onsets are allowed only when one of those nasals is *m. Novel Proto-Koyanic was initially challenged on its failure to explain the clusters *sn̥- and *zn-, which are undeniably attested and would be reconstructed *tʲn- *dʲn- in NPKn, violating the well-established homorganic plosive-nasal rule. However, the lack of *cʰn̥- *cn- in traditional PKn means that these can actually be successfully reconstructed as *kʲn- *gʲn- in NPKn, with later development to *sn̥- *zn- by simple assimilation.
+
+Nasal-nasal onsets are notably rejected, with the three clusters traditionally reconstructed *mn-, *ɲm- and *ŋm- replaced with *nw-, *nʲw-/*ŋʲw-, *ŋw- respectively.
+
+The table below shows an example for each attested biconsonantal cluster within the onset of a single morpheme in NPKn. Greyed out cells indicate forbidden clusters. Fortition was a property applied to the entire onset cluster and is not phonotactically relevant, so the fortis-lenis obstruent pairs are considered together.
+{| class="wikitable"
+|+Novel Proto-Koyanic biconsonantal onset clusters
+! colspan="2" rowspan="2" |
+! colspan="10" |Medial sonorant
+|-
+! colspan="1" rowspan="1" |*-m-
+! colspan="1" rowspan="1" |*-n-
+!*-nʲ-
+! colspan="1" rowspan="1" |*-ŋ-
+!*-ŋʲ-
+!*-lʲ-
+!*-l-
+! colspan="1" rowspan="1" |*-y-
+!*-w-
+!*-x-
+|-
+! rowspan="11" |Initial Consonant
+!*m-
+! colspan="5" rowspan="4" |
+|*hmlʲætʲ
+"liver"
+|*tmlə̄ŋ
+"mouth"
+|*myæ
+"old"
+|*mwə̄lt
+"to return home"
+|*tmxōn
+"hundred"
+|-
+!*n-
+! colspan="1" rowspan="3" |
+|*nlə̄ŋ
+"nostril"
+! colspan="1" rowspan="3" |
+|*nwxomu
+"father"
+|*nxæm
+"lake, pond"
+|-
+!*nʲ-
+|*nʲlə̄mh
+"rite"
+|*nʲwetʲ
+"to scratch"
+|*qnʲoh
+"task, work"
+|-
+! *ŋ-
+|*ŋle
+"fire" 
+|*ŋwə̄ŋ
+"dirt"
+|*ŋxe
+"frog"
+|-
+! colspan="1" rowspan="1" |*b- / *p-
+! colspan="1" rowspan="1" |
+|*pnedxə
+"small"
+|*bnʲə̄b
+"to wrap, roll"
+|*pŋe
+"circle, wheel"
+|*bŋʲxor
+"child"
+|*blʲxəwd
+"mud"
+|*bləŋ
+"to pray"
+| colspan="1" rowspan="1" |*pyə̄b
+"smooth"
+|*bwəb
+"moss"
+|*bŋʲxor
+"child"
+|-
+! colspan="1" rowspan="1" |*d- / *t-
+|*tmō
+"humid"
+! colspan="2" rowspan="2" |
+|*dŋə̄tʲ
+"to bend"
+! colspan="1" rowspan="2" |
+! colspan="1" rowspan="4" |
+| *dlǣmɢ
+"to separate"
+! colspan="1" rowspan="4" |
+|*twe
+"to dry"
+|*dxəw
+"salt"
+|-
+! *dʲ- / *tʲ-
+|*tʲmǣbxə
+"black"
+|*tʲŋlxe
+"to do, perform"
+|*tʲlənʲh
+"flower"
+|*tʲwək
+"string"
+|*tʲxodʲ
+|-
+! colspan="1" rowspan="1" |*gʲ- / *kʲ-
+| colspan="1" rowspan="1" |*gʲmxə̄yd
+"to return, coil"
+| colspan="1" rowspan="1" |*kʲnə̄k
+"to grasp"
+! colspan="1" rowspan="2" |
+! colspan="2" rowspan="3" |
+|*kʲlə̄
+"crab"
+|*gʲwədʲ
+"nut"
+|*gʲxǣtʲ
+"again, repeated"
+|-
+!*g- / *k-
+|*kmə̄d
+"to collect plants"
+|*gnxop
+"chalk"
+|*glə̄y
+"vast"
+|*gwə̄ntʲ
+"to wave"
+|*gxəy
+"to rest"
+|-
+!*ɢ- / *q- 
+|*qmə̄w
+"apple"
+|*ɢnxæb
+"rain"
+|*qnʲxoh
+"task, work"
+|*ɢlʲəd
+"to fall"
+|*qlə̄yd
+"horn"
+|*ɢyəkxe
+"two"
+|*qwōmh
+"to travel, visit"
+|*ɢxækʲ
+"one"
+|-
+!*ʡ- / *h-
+|*ʡmxon
+"to increase"
+|*hnxædʲ
+"clear, empty"
+|*hnʲə̄b
+"hand"
+|*hŋoq
+"fool"
+|*hŋʲə̄ʡ
+"cloud"
+| *hlʲēt
+"snow, white"
+|*ʡlōdxə
+"son, offspring"
+|*hyūq
+"fish"
+|*ʡwǣ
+"sharp"
+|*ʡxēmb
+"wool"
+|}Onset clusters may maximally consist of three consonants, but constraints apply only to pairs of consonants, that is to say that if *C₁C₂-, *C₂C₃- and *C₁C₃- are all allowed onsets, then so was *C₁C₂C₃-. A table of all possible permutations of onset clusters in NPKn is shown below, with greyed out cells representing forbidden forms. Note that many of these are not actually attested, but are theoretically possible.
+{| class="wikitable"
+|+Novel Proto-Koyanic onsets
+! colspan="3" rowspan="3" |
+! colspan="28" |Medial
+|-
+! colspan="6" |None
+! colspan="6" |*-m-
+! colspan="4" |*-n-
+! colspan="4" |*-ŋ-
+! colspan="4" |*-nʲ-
+! colspan="4" |*-ŋʲ-
+|-
+!None
+!*-x-
+!*-l-
+! colspan="1" rowspan="1" |*-w-
+!*-lʲ-
+! colspan="1" rowspan="1" |*-y-
+! colspan="1" rowspan="1" |*-m-
+!*-mx-
+!*-ml-
+!*-mw-
+!*-mlʲ-
+!*-my-
+! colspan="1" rowspan="1" |*-n-
+!*-nx-
+!*-nl-
+!*-nw-
+! colspan="1" rowspan="1" |*-ŋ-
+!*-ŋx-
+!*-ŋl-
+!*-ŋw-
+! colspan="1" rowspan="1" |*-nʲ-
+!*-nʲx-
+! colspan="1" rowspan="1" |*-nʲl-
+! colspan="1" rowspan="1" |*-nʲw-
+!*-ŋʲ-
+!*-ŋʲx-
+!*-ŋʲl-
+!*-ŋʲw-
+|-
+! rowspan="15" |Initial
+! colspan="2" |None
+|*∅-
+|*x-
+|*l-
+|*w-
+|*lʲ-
+|*y-
+|*m-
+|*mx-
+| colspan="1" rowspan="1" |*ml-
+| colspan="1" rowspan="1" |*mw-
+|*mlʲ-
+|*my-
+|*n-
+|*nx-
+| colspan="1" rowspan="1" |*nl-
+| colspan="1" rowspan="1" |*nw-
+|*ŋ-
+|*ŋx-
+| colspan="1" rowspan="1" |*ŋl-
+| colspan="1" rowspan="1" |*ŋw-
+|*nʲ-
+|*nʲx-
+| colspan="1" rowspan="1" |*nʲlx-
+| colspan="1" rowspan="1" |*nʲw-
+|*ŋʲ-
+|*ŋʲx-
+| colspan="1" rowspan="1" |*ŋʲl-
+| colspan="1" rowspan="1" |*ŋʲw-
+|-
+! rowspan="4" |Central
+unpalatalised
+! colspan="1" rowspan="1" |*t-
+|*t-
+|*tx-
+| colspan="1" rowspan="1" |*tl-
+| colspan="1" rowspan="1" |*tw-
+! colspan="2" rowspan="8" |
+| colspan="1" rowspan="1" |*tm-
+| colspan="1" rowspan="1" |*tmx-
+| colspan="1" rowspan="1" |*tml-
+| colspan="1" rowspan="1" |*tmw-
+! colspan="2" rowspan="8" |
+! colspan="4" rowspan="2" |
+| colspan="1" rowspan="1" |*tŋ-
+| colspan="1" rowspan="1" |*tŋx-
+| colspan="1" rowspan="1" |*tŋl-
+| colspan="1" rowspan="1" |*tŋw-
+! colspan="8" rowspan="8" |
+|-
+!*d-
+|*d-
+|*dx-
+|*dl-
+|*dw-
+|*dm-
+|*dmx-
+| colspan="1" rowspan="1" |*dml-
+| colspan="1" rowspan="1" |*dmw-
+|*dŋ-
+|*dŋx-
+|*dŋl-
+|*dŋw-
+|-
+!*k-
+|*k-
+|*kx-
+| colspan="1" rowspan="1" |*kl-
+| colspan="1" rowspan="1" |*kw-
+| colspan="1" rowspan="1" |*km-
+| colspan="1" rowspan="1" |*kmx-
+| colspan="1" rowspan="1" |*kml-
+| colspan="1" rowspan="1" |*kmw-
+| colspan="1" rowspan="1" |*kn-
+| colspan="1" rowspan="1" |*knx-
+| colspan="1" rowspan="1" |*knl-
+| colspan="1" rowspan="1" |*knw-
+! colspan="4" rowspan="2" |
+|-
+!*g-
+|*g-
+|*gx-
+|*gl-
+|*gw-
+|*gm-
+|*gmx-
+| colspan="1" rowspan="1" |*gml-
+| colspan="1" rowspan="1" |*gmw-
+|*gn-
+|*gnx-
+| colspan="1" rowspan="1" |*gnl-
+| colspan="1" rowspan="1" |*gnw-
+|-
+! rowspan="4" |Central
+palatalised
+!*tʲ-
+|*tʲ-
+|*tʲx-
+| colspan="1" rowspan="1" |*tʲl-
+| colspan="1" rowspan="1" |*tʲw-
+| colspan="1" rowspan="1" |*tʲm-
+| colspan="1" rowspan="1" |*tʲmx-
+| colspan="1" rowspan="1" |*tʲml-
+| colspan="1" rowspan="1" |*tʲmw-
+! colspan="4" rowspan="2" |
+| colspan="1" rowspan="1" |*tʲŋ-
+| colspan="1" rowspan="1" |*tʲŋx-
+| colspan="1" rowspan="1" |*tʲŋl-
+| colspan="1" rowspan="1" |*tʲŋw-
+|-
+!*dʲ-
+|*dʲ-
+|*dʲx-
+| colspan="1" rowspan="1" |*dʲl-
+| colspan="1" rowspan="1" |*dʲw-
+|*dʲm-
+|*dʲmx-
+| colspan="1" rowspan="1" |*dʲml-
+| colspan="1" rowspan="1" |*dʲmw-
+|*dʲŋ-
+|*dʲŋx-
+|*dʲŋl-
+|*dʲŋw-
+|-
+! colspan="1" rowspan="1" |*kʲ-
+|*kʲ-
+|*kʲx-
+| colspan="1" rowspan="1" |*kʲl-
+|*kʲw-
+| colspan="1" rowspan="1" |*kʲm-
+| colspan="1" rowspan="1" |*kʲmx-
+| colspan="1" rowspan="1" |*kʲml-
+| colspan="1" rowspan="1" |*kʲmw-
+| colspan="1" rowspan="1" |*kʲn-
+| colspan="1" rowspan="1" |*kʲnx-
+| colspan="1" rowspan="1" |*kʲnl-
+| colspan="1" rowspan="1" |*kʲnw-
+! colspan="4" rowspan="2" |
+|-
+! colspan="1" rowspan="1" |*gʲ-
+|*gʲ-
+|*gʲx-
+| colspan="1" rowspan="1" |*gʲl-
+|*gʲw-
+| colspan="1" rowspan="1" |*gʲm-
+| colspan="1" rowspan="1" |*gʲmx-
+| colspan="1" rowspan="1" |*gʲml-
+| colspan="1" rowspan="1" |*gʲmw-
+| colspan="1" rowspan="1" |*gʲn-
+| colspan="1" rowspan="1" |*gʲnx-
+| colspan="1" rowspan="1" |*gʲnl-
+| colspan="1" rowspan="1" |*gʲnw-
+|-
+! rowspan="6" |Peripheral
+! colspan="1" rowspan="1" |*p-
+|*p-
+|*px-
+| colspan="1" rowspan="1" |*pl-
+| colspan="1" rowspan="1" |*pw-
+|*plʲ-
+|*py-
+! colspan="6" rowspan="2" |
+| colspan="1" rowspan="1" |*pn-
+| colspan="1" rowspan="1" |*pnx-
+| colspan="1" rowspan="1" |*pnl-
+| colspan="1" rowspan="1" |*pnw-
+| colspan="1" rowspan="1" |*pŋ-
+| colspan="1" rowspan="1" |*pŋx-
+| colspan="1" rowspan="1" |*pŋl-
+| colspan="1" rowspan="1" |*pŋw-
+|*pnʲ-
+|*pnʲx-
+|*pnʲl-
+|*pnʲw-
+|*pŋʲ-
+|*pŋʲx-
+|*pŋʲl-
+|*pŋʲw-
+|-
+! colspan="1" rowspan="1" |*b-
+|*b-
+|*bx-
+| colspan="1" rowspan="1" |*bl-
+| colspan="1" rowspan="1" |*bw-
+|*blʲ-
+|*by
+| colspan="1" rowspan="1" |*bn-
+| colspan="1" rowspan="1" |*bnx-
+| colspan="1" rowspan="1" |*bnl-
+| colspan="1" rowspan="1" |*bnw-
+| colspan="1" rowspan="1" |*bŋ-
+| colspan="1" rowspan="1" |*bŋx-
+| colspan="1" rowspan="1" |*bŋl-
+| colspan="1" rowspan="1" |*bŋw-
+|*bnʲ-
+|*bnʲx-
+|*bnʲl-
+|*bnʲw-
+|*bŋʲ-
+|*bŋʲx-
+|*bŋʲl-
+|*bŋʲw-
+|-
+!*q-
+|*q-
+|*qx-
+| colspan="1" rowspan="1" |*ql-
+| colspan="1" rowspan="1" |*qw-
+|*qlʲ-
+|*qy-
+| colspan="1" rowspan="1" |*qm-
+| colspan="1" rowspan="1" |*qmx-
+| colspan="1" rowspan="1" |*qml-
+| colspan="1" rowspan="1" |*qmw-
+|*qmlʲ-
+|*qmy-
+| colspan="1" rowspan="1" |*qn-
+| colspan="1" rowspan="1" |*qnx-
+| colspan="1" rowspan="1" |*qnl-
+| colspan="1" rowspan="1" |*qnw-
+! colspan="4" rowspan="2" |
+|*qnʲ-
+|*qnʲx-
+|*qnʲl-
+|*qnʲw-
+! colspan="4" rowspan="2" |
+|-
+!*ɢ-
+|*ɢ-
+|*ɢx-
+| colspan="1" rowspan="1" |*ɢl-
+| colspan="1" rowspan="1" |*ɢw-
+|*ɢlʲ-
+|*ɢy
+| colspan="1" rowspan="1" |*ɢm-
+| colspan="1" rowspan="1" |*ɢmx-
+| colspan="1" rowspan="1" |*ɢml-
+| colspan="1" rowspan="1" |*ɢmw-
+|*ɢmlʲ-
+|*ɢmy-
+| colspan="1" rowspan="1" |*ɢn-
+| colspan="1" rowspan="1" |*ɢnx-
+| colspan="1" rowspan="1" |*ɢnl-
+| colspan="1" rowspan="1" |*ɢnw-
+|*ɢnʲ-
+|*ɢnʲx-
+|*ɢnʲl-
+|*ɢnʲw-
+|-
+!*h-
+|*h-
+|*hx-
+| colspan="1" rowspan="1" |*hl-
+| colspan="1" rowspan="1" |*hw-
+|*hlʲ-
+|*hy-
+| colspan="1" rowspan="1" |*hm-
+| colspan="1" rowspan="1" |*hmx-
+| colspan="1" rowspan="1" |*hml-
+| colspan="1" rowspan="1" |*hmw-
+|*hmlʲ-
+|*hmy-
+| colspan="1" rowspan="1" |*hn-
+| colspan="1" rowspan="1" |*hnx-
+| colspan="1" rowspan="1" |*hnl-
+| colspan="1" rowspan="1" |*hnw-
+| colspan="1" rowspan="1" |*hŋ-
+| colspan="1" rowspan="1" |*hŋx-
+| colspan="1" rowspan="1" |*hŋl-
+| colspan="1" rowspan="1" |*hŋw-
+|*hnʲ-
+|*hnʲx-
+|*hnʲl-
+|*hnʲw-
+|*hŋʲ-
+|*hŋʲx-
+|*hŋʲl-
+|*hŋʲw-
+|-
+!*ʡ-
+|*ʡ-
+|*ʡx-
+| colspan="1" rowspan="1" |*ʡl-
+| colspan="1" rowspan="1" |*ʡw-
+|*ʡlʲ-
+|*ʡy
+| colspan="1" rowspan="1" |*ʡm-
+| colspan="1" rowspan="1" |*ʡmx-
+| colspan="1" rowspan="1" |*ʡml-
+| colspan="1" rowspan="1" |*ʡmw-
+|*ʡmlʲ-
+|*ʡmy-
+| colspan="1" rowspan="1" |*ʡn-
+| colspan="1" rowspan="1" |*ʡnx-
+| colspan="1" rowspan="1" |*ʡnl-
+| colspan="1" rowspan="1" |*ʡnw-
+| colspan="1" rowspan="1" |*ʡŋ-
+| colspan="1" rowspan="1" |*ʡŋx-
+| colspan="1" rowspan="1" |*ʡŋl-
+| colspan="1" rowspan="1" |*ʡŋw-
+|*ʡnʲ-
+|*ʡnʲx-
+|*ʡnʲl-
+|*ʡnʲw-
+|*ʡŋʲ-
+|*ʡŋʲx-
+|*ʡŋʲl-
+|*ʡŋʲw-
+|}
